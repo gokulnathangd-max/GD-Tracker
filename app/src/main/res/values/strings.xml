@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GD Tracker</string>
+    <string name="device_admin_label">GD Tracker Strict Lockdown</string>
+    <string name="device_admin_description">Prevents impulsive uninstallation of GD Tracker while active app limits or focus schedules are running.</string>
+</resources>
